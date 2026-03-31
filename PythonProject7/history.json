@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "fichier_original": "test_simle.csv",
+    "fichier_nettoye": "cleaned_test_simle.csv",
+    "date": "2026-02-18 04:04:43",
+    "lignes_avant": 10,
+    "lignes_apres": 8,
+    "valeurs_manquantes_corrigees": 4,
+    "doublons_supprimes": 2,
+    "valeurs_aberrantes_corrigees": 1
+  },
+  {
+    "id": 2,
+    "fichier_original": "cleaned_test_simle_4.csv",
+    "fichier_nettoye": "cleaned_cleaned_test_simle_4.csv",
+    "date": "2026-02-18 22:02:36",
+    "lignes_avant": 8,
+    "lignes_apres": 8,
+    "valeurs_manquantes_corrigees": 4,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 1
+  },
+  {
+    "id": 3,
+    "fichier_original": "cleaned_cleaned_test_simle_4.csv",
+    "fichier_nettoye": "cleaned_cleaned_cleaned_test_simle_4.csv",
+    "date": "2026-02-19 20:16:58",
+    "lignes_avant": 8,
+    "lignes_apres": 8,
+    "valeurs_manquantes_corrigees": 4,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 0
+  },
+  {
+    "id": 4,
+    "fichier_original": "property_data1.csv",
+    "fichier_nettoye": "cleaned_property_data1.csv",
+    "date": "2026-02-26 17:38:18",
+    "lignes_avant": 9,
+    "lignes_apres": 9,
+    "valeurs_manquantes_corrigees": 8,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 1
+  },
+  {
+    "id": 5,
+    "fichier_original": "property_data1.csv",
+    "fichier_nettoye": "cleaned_property_data1.csv",
+    "date": "2026-03-04 18:23:49",
+    "lignes_avant": 9,
+    "lignes_apres": 9,
+    "valeurs_manquantes_corrigees": 8,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 1
+  },
+  {
+    "id": 6,
+    "fichier_original": "property_data1.csv",
+    "fichier_nettoye": "cleaned_property_data1.csv",
+    "date": "2026-03-04 18:28:32",
+    "lignes_avant": 9,
+    "lignes_apres": 9,
+    "valeurs_manquantes_corrigees": 12,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 3
+  },
+  {
+    "id": 7,
+    "fichier_original": "property_data1.csv",
+    "fichier_nettoye": "cleaned_property_data1.csv",
+    "date": "2026-03-04 19:19:22",
+    "lignes_avant": 9,
+    "lignes_apres": 9,
+    "valeurs_manquantes_corrigees": 12,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 3
+  },
+  {
+    "id": 8,
+    "fichier_original": "property_data1.csv",
+    "fichier_nettoye": "cleaned_property_data1.csv",
+    "date": "2026-03-04 19:32:29",
+    "lignes_avant": 9,
+    "lignes_apres": 9,
+    "valeurs_manquantes_corrigees": 12,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 3
+  },
+  {
+    "id": 9,
+    "fichier_original": "property_data2.csv",
+    "fichier_nettoye": "cleaned_property_data2.csv",
+    "date": "2026-03-04 21:29:41",
+    "lignes_avant": 9,
+    "lignes_apres": 9,
+    "valeurs_manquantes_corrigees": 12,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 3
+  },
+  {
+    "id": 10,
+    "fichier_original": "donnees_test_5000_1.json",
+    "fichier_nettoye": "cleaned_donnees_test_5000_1.csv",
+    "date": "2026-03-04 21:37:37",
+    "lignes_avant": 5500,
+    "lignes_apres": 5500,
+    "valeurs_manquantes_corrigees": 585,
+    "doublons_supprimes": 0,
+    "valeurs_aberrantes_corrigees": 764
+  }
+]

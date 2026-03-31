@@ -1,0 +1,9 @@
+Name,Age,Salary,City,Score
+Alice,0.0,0.0625,Paris,0.4117647058823529
+Bob,0.5,,Lyon,0.7058823529411765
+Charlie,1.0,0.6875,Paris,0.0
+David,0.45,1.0,Nice,1.0
+Eve,0.3,0.375,,0.5882352941176471
+Frank,0.7,0.21875,Marseille,0.23529411764705882
+,0.4,0.4375,Toulouse,0.7647058823529411
+George,0.2,0.0,Bordeaux,
